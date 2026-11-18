@@ -12,8 +12,8 @@
     <File Path=".editorconfig" />
     <File Path=".gitattributes" />
     <File Path=".gitignore" />
+    <File Path=".globalconfig" />
     <File Path="AGENTS.md" />
-    <File Path="Analyzers.ruleset" />
     <File Path="BunnyTail.MemberAccessor.sln.DotSettings" />
     <File Path="BunnyTail.MemberAccessor.props" />
     <File Path="BunnyTail.MemberAccessor.targets" />
