@@ -21,7 +21,7 @@ if "%RID%"=="" set "RID=win-x64"
 
 set "PROJECT_DIR=%~dp0"
 set "PROJECT=%PROJECT_DIR%BunnyTail.MemberAccessor.AotTests.csproj"
-set "PUBLISH_DIR=%PROJECT_DIR%bin\%CONFIG%\net10.0\%RID%\publish"
+set "PUBLISH_DIR=%PROJECT_DIR%bin\%CONFIG%\net11.0\%RID%\publish"
 set "EXE=%PUBLISH_DIR%\BunnyTail.MemberAccessor.AotTests.exe"
 
 rem --- Ensure vswhere.exe is reachable so the native linker can be located ---
